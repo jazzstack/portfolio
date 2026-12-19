@@ -1,0 +1,130 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   DESIGN TOKENS — neutral type system
+   The only place palette colours are authored. Every surface, line, icon and
+   WebGL material derives from these variables, switched by [data-theme].
+   The single chromatic exception is the scroll-velocity RGB split (see the
+   chromatic aberration rule in globals.css), which is an optical effect on
+   rendered content rather than a palette colour.
+   ───────────────────────────────────────────────────────────────────────────── */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Core palette */
+  --bg: #0b0b0b;
+  --surface: #ffffff;
+  --surface-soft: #efefed;
+  --text: #f9f9f7;
+  --text-soft: #cecfce;
+  --text-muted: #4c4c4e;
+  --particle: 255 255 255;
+
+  /* Derived neutrals (mixed from the core palette, never new hues) */
+  --text-2: color-mix(in srgb, var(--text) 76%, var(--bg));
+  --text-3: color-mix(in srgb, var(--text) 58%, var(--bg));
+  --line: color-mix(in srgb, var(--text) 12%, transparent);
+  --line-strong: color-mix(in srgb, var(--text) 28%, transparent);
+  --glass: color-mix(in srgb, var(--bg) 55%, transparent);
+  --scrim: color-mix(in srgb, var(--bg) 72%, transparent);
+  --card-shadow: 0 30px 80px -40px color-mix(in srgb, var(--bg) 90%, transparent);
+  --grain-opacity: 0.07;
+  --scrollbar: color-mix(in srgb, var(--text) 22%, transparent);
+
+  /* Ink on white surfaces (--surface / --surface-soft) */
+  --on-surface: var(--bg);
+  --on-surface-2: var(--text-muted);
+  --on-surface-3: color-mix(in srgb, var(--bg) 58%, var(--surface));
+  --on-surface-line: color-mix(in srgb, var(--bg) 12%, transparent);
+  --on-surface-line-strong: color-mix(in srgb, var(--bg) 28%, transparent);
+
+  /* Inverted chip: solid text-coloured chip with --bg as the text */
+  --chip-bg: var(--text);
+  --chip-fg: var(--bg);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core palette */
+  --bg: #b9b9b9;
+  --surface: #ffffff;
+  --surface-soft: #f6f6f5;
+  --text: #211f21;
+  --text-soft: #cbcac9;
+  --text-muted: #909191;
+  --particle: 33 31 33;
+
+  /* Derived neutrals (mixed from the core palette, never new hues) */
+  --text-2: color-mix(in srgb, var(--text) 85%, var(--bg));
+  --text-3: color-mix(in srgb, var(--text) 76%, var(--bg));
+  --line: color-mix(in srgb, var(--text) 18%, transparent);
+  --line-strong: color-mix(in srgb, var(--text) 36%, transparent);
+  --glass: color-mix(in srgb, var(--bg) 55%, transparent);
+  --scrim: color-mix(in srgb, var(--bg) 72%, transparent);
+  --card-shadow: 0 30px 70px -44px color-mix(in srgb, var(--text) 45%, transparent);
+  --grain-opacity: 0.05;
+  --scrollbar: color-mix(in srgb, var(--text) 30%, transparent);
+
+  /* Ink on white surfaces (--surface / --surface-soft) */
+  --on-surface: var(--text);
+  --on-surface-2: color-mix(in srgb, var(--text) 74%, var(--surface));
+  --on-surface-3: color-mix(in srgb, var(--text) 62%, var(--surface));
+  --on-surface-line: color-mix(in srgb, var(--text) 14%, transparent);
+  --on-surface-line-strong: color-mix(in srgb, var(--text) 32%, transparent);
+
+  /* Inverted chip: solid text-coloured chip with --bg as the text */
+  --chip-bg: var(--text);
+  --chip-fg: var(--bg);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TAILWIND v4 CSS-FIRST THEME MAPPING (there is no tailwind.config file;
+   @theme inline is the v4 equivalent): bg-bg, bg-surface, bg-surface-soft,
+   text-text, text-text-2, text-text-soft, text-text-muted, border-line,
+   font-display, font-sans, font-mono, …
+   ───────────────────────────────────────────────────────────────────────────── */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-text: var(--text);
+  --color-text-soft: var(--text-soft);
+  --color-text-muted: var(--text-muted);
+  --color-muted: var(--text-muted);
+  --color-soft: var(--text-soft);
+  --color-secondary: var(--text-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-particle: rgb(var(--particle));
+
+  --font-display: var(--type-display);
+  --font-sans: var(--type-body);
+  --font-mono: var(--type-mono);
+
+  --radius-control: 8px;
+  --radius-card: 18px;
+  --radius-panel: 28px;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TYPE SYSTEM
+   Display: Inter Tight 500–700, tracking -0.04em, leading 0.9–1.
+   Labels / metadata: JetBrains Mono, uppercase, 11–12px, tracking 0.05–0.1em.
+   Body: Inter, 15–16px, normal case, leading 1.5.
+   ───────────────────────────────────────────────────────────────────────────── */
+:root {
+  --type-display: var(--font-inter-tight), "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-body: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --tracking-display: -0.04em;
+  --tracking-label: 0.08em;
+  --size-label: 0.6875rem;
+  --size-body: 1rem;
+}

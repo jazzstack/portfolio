@@ -1,0 +1,90 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 5264 >>
+stream
+BT /F2 28 Tf 0.05 0.05 0.09 rg 1 0 0 1 56.00 779.89 Tm (Shubhadeep Dutta) Tj ET
+BT /F1 10.5 Tf 0.34 0.34 0.42 rg 1 0 0 1 56.00 759.89 Tm (Web Developer & Designer · interface engineering, landing pages, product UI) Tj ET
+BT /F1 9 Tf 0.42 0.42 0.50 rg 1 0 0 1 56.00 743.89 Tm (sd.shubhadeep@gmail.com  ·  shubhadeepdutta.example  ·  github.com/your-handle  ·  India \(IST, UTC+5:30\)) Tj ET
+0.6 w 0.78 0.78 0.84 RG 56 732.89 m 539.28 732.89 l S
+BT /F3 8 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 718.89 Tm (SAMPLE RÉSUMÉ · replace public/resume-sample.pdf with your own PDF before publishing.) Tj ET
+BT /F2 8.5 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 700.89 Tm (PROFILE) Tj ET
+0.6 w 0.86 0.86 0.90 RG 56 693.89 m 539.28 693.89 l S
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 678.89 Tm (BCA graduate \(2025\) working across design and development. I build fast, accessible web products - from) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 663.89 Tm (the first wireframe to the last millisecond - and have shipped open-source software with a distributed) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 648.89 Tm (team. Currently taking freelance projects via Upwork and directly with founders and small teams.) Tj ET
+BT /F2 8.5 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 615.89 Tm (EXPERIENCE) Tj ET
+0.6 w 0.86 0.86 0.90 RG 56 608.89 m 539.28 608.89 l S
+BT /F2 11.5 Tf 0.07 0.07 0.11 rg 1 0 0 1 56.00 578.89 Tm (Freelance Web Developer & Designer) Tj ET
+BT /F1 9 Tf 0.42 0.40 0.52 rg 1 0 0 1 479.88 578.89 Tm (2026 - present) Tj ET
+BT /F1 9.5 Tf 0.38 0.38 0.46 rg 1 0 0 1 56.00 565.39 Tm (Upwork + direct clients · Remote) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 551.39 Tm (Design and build landing pages, web apps and interfaces with Next.js, TypeScript, Tailwind CSS and) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 537.47 Tm (Three.js.) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 522.06 Tm (Own scope, weekly demos and deployment on Vercel; focus on performance budgets and accessibility.) Tj ET
+BT /F2 11.5 Tf 0.07 0.07 0.11 rg 1 0 0 1 56.00 493.14 Tm (Core Developer \(one of four\)) Tj ET
+BT /F1 9 Tf 0.42 0.40 0.52 rg 1 0 0 1 479.88 493.14 Tm (2026 - present) Tj ET
+BT /F1 9.5 Tf 0.38 0.38 0.46 rg 1 0 0 1 56.00 479.64 Tm (OpenMouse · open-source browser mouse configurator · Remote / open source) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 465.64 Tm (Contribute to a WebHID control panel that configures 281+ mice across 45 brands with no installs or) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 451.73 Tm (accounts.) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 436.31 Tm (Work across the Preact/Vite client, @openmouse/protocol package and Rust desktop bridge; AGPL-3.0.) Tj ET
+BT /F2 11.5 Tf 0.07 0.07 0.11 rg 1 0 0 1 56.00 407.39 Tm (Web Development Intern) Tj ET
+BT /F1 9 Tf 0.42 0.40 0.52 rg 1 0 0 1 490.14 407.39 Tm (2024 - 2025) Tj ET
+BT /F1 9.5 Tf 0.38 0.38 0.46 rg 1 0 0 1 56.00 393.89 Tm (Early-stage product startup · India) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 379.89 Tm (Built internal dashboards and marketing pages; turned Figma flows into responsive, reusable components.) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 364.48 Tm (Measured and improved Lighthouse scores and Core Web Vitals on key pages.) Tj ET
+BT /F2 8.5 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 332.56 Tm (EDUCATION) Tj ET
+0.6 w 0.86 0.86 0.90 RG 56 325.56 m 539.28 325.56 l S
+BT /F2 11.5 Tf 0.07 0.07 0.11 rg 1 0 0 1 56.00 295.56 Tm (Bachelor of Computer Applications \(BCA\)) Tj ET
+BT /F1 9 Tf 0.42 0.40 0.52 rg 1 0 0 1 476.46 295.56 Tm (Graduated 2025) Tj ET
+BT /F1 9.5 Tf 0.38 0.38 0.46 rg 1 0 0 1 56.00 282.06 Tm (Computer Applications · India) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 268.06 Tm (Coursework in web technologies, databases, data structures and software engineering.) Tj ET
+BT /F2 8.5 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 236.15 Tm (SKILLS) Tj ET
+0.6 w 0.86 0.86 0.90 RG 56 229.15 m 539.28 229.15 l S
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 214.15 Tm (Frontend: React, Next.js \(App Router\), TypeScript, Tailwind CSS, GSAP, Framer Motion, Three.js / R3F) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 197.15 Tm (Backend & data: Node.js, Route Handlers, Supabase \(Postgres, RLS, Auth\), REST APIs, validation) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 180.15 Tm (Design & craft: Figma, UI systems, prototyping, responsive layout, accessibility \(WCAG AA\), web) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 165.15 Tm (performance) Tj ET
+BT /F1 10 Tf 0.24 0.24 0.30 rg 1 0 0 1 56.00 148.15 Tm (Tooling: Git, Vite, Vercel, Cloudflare Pages, Lighthouse, Playwright) Tj ET
+BT /F2 8.5 Tf 0.45 0.36 0.95 rg 1 0 0 1 56.00 115.15 Tm (SELECTED WORK) Tj ET
+0.6 w 0.86 0.86 0.90 RG 56 108.15 m 539.28 108.15 l S
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 93.15 Tm (OpenMouse · browser-based WebHID mouse configurator \(open source, 3.6k+ GitHub stars\).) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 77.73 Tm (Atelier Nira · editorial landing page concept for an architecture studio \(sample project\).) Tj ET
+BT /F1 9.8 Tf 0.24 0.24 0.30 rg 1 0 0 1 67.00 62.31 Tm (Parcel · client portal and dashboard concept for independent studios \(sample project\).) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Title (Shubhadeep Dutta - Resume) /Author (Shubhadeep Dutta) >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000000490 00000 n 
+0000005806 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R /Info 8 0 R >>
+startxref
+5889
+%%EOF
